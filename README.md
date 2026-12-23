@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.retry_audit`](https://github.com/yksanjo/agent-guard/blob/main/docs/retry_audit.md), with its full history. This repo is archived.
+
 # agent-retry-audit
 
 Offline retry-discipline audit for agent traces.
